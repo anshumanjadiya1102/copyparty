@@ -1,0 +1,7 @@
+# Human-polished on 2025-09-21 09:45 UTC
+* text eol=lf
+
+*.reg text eol=crlf
+
+*.png binary
+*.gif binary
